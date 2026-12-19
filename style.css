@@ -1,0 +1,191 @@
+/* =========================================
+   Base Styles, Typography & Blue Palette
+   ========================================= */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f6fc;
+    color: #0d2238; /* High-contrast dark navy (WCAG AAA) */
+    font-family: "Sakkal Majalla", "Traditional Arabic", "Arabic Typesetting", "Geeza Pro", "Segoe UI", Tahoma, Arial, sans-serif;
+    font-size: 21px; /* Sakkal Majalla renders visually smaller than Latin fonts */
+    line-height: 1.8; /* Extra vertical space for Arabic script and diacritics */
+}
+
+/* =========================================
+   Header & Navigation
+   ========================================= */
+header {
+    background-color: #0b3d6e; /* Deep navy blue */
+    color: #ffffff;
+    padding: 16px 24px;
+    border-bottom: 4px solid #1d6fb8;
+}
+
+nav {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 16px;
+}
+
+nav a {
+    color: #ffffff;
+    background-color: #14538e;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    padding: 8px 20px;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+nav a:hover {
+    background-color: #1d6fb8;
+    text-decoration: underline;
+}
+
+/* High-visibility keyboard focus indicator on dark background */
+nav a:focus-visible {
+    outline: 3px solid #ffbf00;
+    outline-offset: 3px;
+}
+
+/* =========================================
+   Main Layout (CSS Grid)
+   ========================================= */
+main {
+    max-width: 1000px;
+    margin: 32px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+main div {
+    background-color: #ffffff;
+    border: 1px solid #c5daf0;
+    border-right: 5px solid #1565c0; /* RTL accent border */
+    border-radius: 8px;
+    padding: 24px 28px;
+}
+
+/* =========================================
+   Headings, Paragraphs & Links
+   ========================================= */
+h1, h2, h3 {
+    color: #0b3d6e;
+    line-height: 1.4;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 26px;
+    margin-bottom: 14px;
+}
+
+p {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+main a {
+    color: #004a99; /* High-contrast blue link (WCAG AAA on white) */
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+main a:hover {
+    color: #002b5c;
+    background-color: #e3f0fc;
+}
+
+/* High-visibility keyboard focus indicator on light background */
+main a:focus-visible {
+    outline: 3px solid #004a99;
+    outline-offset: 3px;
+    border-radius: 3px;
+}
+
+/* =========================================
+   Lists & Resources Grid
+   ========================================= */
+ul {
+    padding-right: 24px;
+    margin: 0;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+ol {
+    padding-right: 24px;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    justify-content: space-between;
+    gap: 24px;
+}
+
+ol li {
+    background-color: #f7fbff;
+    border: 1px solid #d2e4f7;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+/* =========================================
+   Images
+   ========================================= */
+img {
+    display: block;
+    width: 320px;
+    max-width: 100%; /* Prevents overflow on small screens */
+    height: auto;
+    margin-top: 12px;
+    border: 2px solid #90b8e0;
+    border-radius: 6px;
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+footer {
+    background-color: #0b3d6e;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 19px;
+}
+
+/* =========================================
+   Accessibility: Reduced Motion
+   ========================================= */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        transition: none !important;
+    }
+}
